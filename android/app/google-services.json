@@ -1,0 +1,86 @@
+{
+  "project_info": {
+    "project_number": "154197649629",
+    "project_id": "lapp-d0917",
+    "storage_bucket": "lapp-d0917.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:154197649629:android:99fc564f998ae2c4299334",
+        "android_client_info": {
+          "package_name": "app.testbnpnew.service"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9zi6OM6vBPWs9pANSRcnF0WoS5uhptvg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:154197649629:android:18720fb93923e61b299334",
+        "android_client_info": {
+          "package_name": "com.example.lapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9zi6OM6vBPWs9pANSRcnF0WoS5uhptvg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:154197649629:android:23af11806be24834299334",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9zi6OM6vBPWs9pANSRcnF0WoS5uhptvg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:154197649629:android:a9533339cfd795a8299334",
+        "android_client_info": {
+          "package_name": "com.example.uservisiteapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9zi6OM6vBPWs9pANSRcnF0WoS5uhptvg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
